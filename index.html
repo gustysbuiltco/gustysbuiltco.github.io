@@ -29,6 +29,9 @@ header{background:#10191f;border-bottom:1px solid #b7783e55}
 @media(max-width:570px){.nav{min-height:72px;gap:10px}.brand{gap:7px;font-size:.79rem;letter-spacing:.02em}.brand img{width:48px;height:48px}.brand small{font-size:.52rem;letter-spacing:.035em;margin-top:4px}.navlinks .btn{font-size:.82rem;white-space:nowrap}.wrap{padding:0 18px}.hero{padding:43px 0 48px}.hero h1{margin:15px 0 20px}.hero-layout{gap:26px}.hero .trust{margin-top:22px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
+
+/* Optional, privacy-conscious website analytics */
+[hidden]{display:none!important}.analytics-notice{position:fixed;z-index:20;bottom:12px;left:12px;right:12px;max-width:760px;margin:auto;background:#10191f;color:#f5e9d8;border:1px solid #d38b49;border-radius:8px;box-shadow:0 8px 32px #0005;padding:14px 18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:.86rem;line-height:1.4}.analytics-notice p{margin:0;flex:1 1 280px}.analytics-choices{display:flex;gap:8px;flex-wrap:wrap}.analytics-choices .btn{font-size:.82rem;padding:10px 13px}.privacy-details{flex:1 1 100%;border-top:1px solid #ffffff25;padding-top:12px}.privacy-details summary{cursor:pointer;width:max-content;text-decoration:underline;text-underline-offset:3px}.privacy-details p{max-width:780px;margin:8px 0}.privacy-settings{color:#e5c49d;background:none;border:0;padding:0;font:inherit;text-decoration:underline;cursor:pointer}.privacy-settings:focus-visible{outline:2px solid #e7aa71;outline-offset:3px}@media(max-width:570px){.analytics-notice{bottom:8px;left:8px;right:8px;padding:12px}.analytics-choices{width:100%}.analytics-choices .btn{flex:1}}
 </style></head><body id="top">
 <header><div class="wrap nav"><a class="brand" href="#top"><img src="assets/gustys-logo.webp" alt="" width="64" height="64"><span>GUSTY'S BUILT CO.<small>BUILT RIGHT. FIXED RIGHT.</small></span></a><nav class="navlinks" aria-label="Main navigation"><a class="hide-mobile" href="#services">Services</a><a class="hide-mobile" href="#how">How It Works</a><a class="btn" href="tel:+18016080360">Call Now</a></nav></div></header>
 <main><div class="hero"><div class="wrap hero-layout"><div class="hero-copy"><div class="eyebrow">Salt Lake County • Utah</div><h1>Good work.<br><em>Done right.</em></h1><p>From the small fixes to the projects you've been putting off, Gusty's Built Co. helps you take care of your home with straightforward, dependable handyman service.</p><div class="actions"><a class="btn" href="#estimate">Request a Free Estimate →</a><a class="btn outline" href="tel:+18016080360">Call (801) 608-0360</a></div><div class="trust"><span>Local handyman service</span><span>Clear communication</span><span>Salt Lake County coverage</span></div></div><img class="hero-cover" src="assets/gustys-cover.webp" alt="Gusty’s Built Co. mountain and crossed-hammer brand artwork, with workshop tools" width="1344" height="756" fetchpriority="high"></div></div>
@@ -43,5 +46,58 @@ header{background:#10191f;border-bottom:1px solid #b7783e55}
 <section class="band" id="how"><div class="wrap"><div class="eyebrow">Simple Process</div><h2>Let's get it taken care of.</h2><p class="lead">No complicated process. Just a clear path from your request to the finished job.</p><div class="steps"><div class="step"><b>01</b><h3>Tell us what you need</h3><p>Call or send a few details about your project.</p></div><div class="step"><b>02</b><h3>Review the scope</h3><p>We'll discuss the work, availability and an estimate.</p></div><div class="step"><b>03</b><h3>Get it done</h3><p>Schedule the job and get back to enjoying your home.</p></div></div></div></section>
 <section id="estimate"><div class="wrap split"><div><div class="eyebrow">Let's Talk</div><h2>Request a free estimate.</h2><p class="lead">Have a repair or project in mind? Share a few details and we'll be in touch.</p><div class="contact"><p><strong>Call:</strong> <a href="tel:+18016080360">(801) 608-0360</a></p><p><strong>Email:</strong> <a href="mailto:gustysbuiltco@gmail.com">gustysbuiltco@gmail.com</a></p></div><div class="area"><strong>Proudly serving Salt Lake County, Utah.</strong><div>Including Salt Lake City, West Jordan, South Jordan, Riverton, Herriman, Sandy, Draper and surrounding communities.</div></div></div>
 <div class="panel"><h3>Tell us what you need</h3><p>Have a repair or project in mind? Fill out our short estimate request form. We’ll review your details and reach out to discuss the next steps.</p><a class="btn" href="https://forms.gle/EwY31ibML5xV94gc8" target="_blank" rel="noopener noreferrer" style="width:100%">Request My Free Estimate →</a><p class="fine">Opens our secure Google Form in a new tab. Your information is submitted directly through Google Forms.</p><p class="fine">Prefer to talk? Call <a href="tel:+18016080360">(801) 608-0360</a>.</p></div></div></section></main>
-<footer><div class="wrap"><div><strong>GUSTY'S BUILT CO. LLC</strong><div>Built Right. Fixed Right.</div><div>Serving Salt Lake County, Utah</div></div><div><a href="tel:+18016080360">(801) 608-0360</a> · <a href="mailto:gustysbuiltco@gmail.com">gustysbuiltco@gmail.com</a><div>© <span id="year"></span> Gusty's Built Co. LLC</div></div></div></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script></body></html>
+<footer><div class="wrap"><div><strong>GUSTY'S BUILT CO. LLC</strong><div>Built Right. Fixed Right.</div><div>Serving Salt Lake County, Utah</div></div><div><a href="tel:+18016080360">(801) 608-0360</a> · <a href="mailto:gustysbuiltco@gmail.com">gustysbuiltco@gmail.com</a><div>© <span id="year"></span> Gusty's Built Co. LLC</div></div><details class="privacy-details" id="privacy-info"><summary>Privacy &amp; analytics</summary><p>With your permission, this site uses Google Analytics to understand visits, approximate geographic area, device types and interactions with contact buttons. Google Analytics uses cookies and receives usage data; advertising personalization is disabled in our site tag. You can decline or change analytics preferences at any time. We do not send your estimate form answers to Google Analytics. If you request an estimate using our external Google Form, the information you choose to provide is used to respond to your inquiry. Learn more about <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google’s use of data</a>. Questions? Contact us at <a href="mailto:gustysbuiltco@gmail.com">gustysbuiltco@gmail.com</a>.</p><button type="button" class="privacy-settings" id="analytics-settings">Change analytics preferences</button></details></div></footer><div class="analytics-notice" id="analytics-notice" hidden role="region" aria-label="Optional website analytics"><p>We use optional Google Analytics to understand what’s working on our website. <a href="#privacy-info">Privacy information</a>.</p><div class="analytics-choices"><button type="button" class="btn outline" id="analytics-decline">Decline</button><button type="button" class="btn" id="analytics-accept">Allow analytics</button></div></div>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script><script>
+/* GA4: optional measurement, no advertising features; no form values collected. */
+(function(){
+  const id='G-709C0R8272', key='gustys-analytics-preference';
+  const notice=document.getElementById('analytics-notice');
+  let preference=null, started=false;
+  try{preference=localStorage.getItem(key)}catch(e){}
+  window['ga-disable-'+id]=preference!=='allow';
+  function startAnalytics(){
+    if(started)return;
+    started=true;
+    window['ga-disable-'+id]=false;
+    window.dataLayer=window.dataLayer||[];
+    window.gtag=function(){window.dataLayer.push(arguments)};
+    gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+    gtag('js',new Date());
+    gtag('config',id,{allow_google_signals:false,allow_ad_personalization_signals:false,page_location:location.origin+location.pathname});
+    const tag=document.createElement('script');tag.async=true;
+    tag.src='https://www.googletagmanager.com/gtag/js?id='+id;
+    document.head.appendChild(tag);
+  }
+  function setPreference(value){
+    preference=value;
+    try{localStorage.setItem(key,value)}catch(e){}
+    notice.hidden=true;
+    if(value==='allow'){
+      if(started){window['ga-disable-'+id]=false;gtag('consent','update',{analytics_storage:'granted'});}
+      else startAnalytics();
+    }else{
+      window['ga-disable-'+id]=true;
+      if(started)gtag('consent','update',{analytics_storage:'denied'});
+      document.cookie.split(';').forEach(function(cookie){
+        const name=cookie.split('=')[0].trim();
+        if(/^_ga(?:_|$)/.test(name)){
+          document.cookie=name+'=; Max-Age=0; Path=/; SameSite=Lax';
+          document.cookie=name+'=; Max-Age=0; Path=/; Domain='+location.hostname+'; SameSite=Lax';
+        }
+      });
+    }
+  }
+  document.getElementById('analytics-accept').addEventListener('click',function(){setPreference('allow')});
+  document.getElementById('analytics-decline').addEventListener('click',function(){setPreference('decline')});
+  document.getElementById('analytics-settings').addEventListener('click',function(){notice.hidden=false;document.getElementById('analytics-decline').focus()});
+  notice.querySelector('a').addEventListener('click',function(){document.getElementById('privacy-info').open=true;notice.hidden=true});
+  if(preference==='allow')startAnalytics();else if(preference!=='decline')notice.hidden=false;
+  document.addEventListener('click',function(e){
+    const link=e.target.closest('a[href]');
+    if(!link||preference!=='allow'||!started)return;
+    const href=link.getAttribute('href');
+    const name=href==='https://forms.gle/EwY31ibML5xV94gc8'?'estimate_form_click':href==='#estimate'?'estimate_section_click':href.startsWith('tel:')?'phone_click':href.startsWith('mailto:')?'email_click':null;
+    if(name)gtag('event',name,{send_to:id,link_placement:link.closest('header')?'header':link.closest('.hero')?'hero':link.closest('footer')?'footer':'estimate_section'});
+  });
+})();
+</script></body></html>
